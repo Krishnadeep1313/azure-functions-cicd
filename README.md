@@ -20,7 +20,7 @@ This lab provisions storage-backed serverless container infrastructure declarati
 
 ## 🏗️ Architecture Diagram
 
-(architecture-diagram.jpeg)
+(./architecture-diagram.jpeg)
 
 **How It Works:**
 - `infra/main.tf` provisions and tracks the Azure Resource Group, Storage Account (`AzureWebJobsStorage`), Container Apps Environment, and Container App declaratively in `eastus`.
